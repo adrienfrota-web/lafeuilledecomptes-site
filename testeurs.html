@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programme testeurs — LaFeuilleDeComptes</title>
+<meta name="claude:search" content="Programme testeurs LaFeuilleDeComptes : reçois un modèle Excel et donne un avis honnête. Places limitées, avis publiés sans retouche.">
+<meta name="description" content="Programme testeurs LaFeuilleDeComptes : reçois un modèle Excel et donne un avis honnête. Places limitées, avis publiés sans retouche.">
+<link rel="canonical" href="https://VOTRE-DOMAINE.example/testeurs.html">
+<meta property="og:type" content="website"><meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="LaFeuilleDeComptes">
+<meta property="og:title" content="Programme testeurs — LaFeuilleDeComptes"><meta property="og:description" content="Programme testeurs LaFeuilleDeComptes : reçois un modèle Excel et donne un avis honnête. Places limitées, avis publiés sans retouche.">
+<meta property="og:url" content="https://VOTRE-DOMAINE.example/testeurs.html"><meta property="og:image" content="https://VOTRE-DOMAINE.example/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="img/favicon.png"><link rel="apple-touch-icon" href="img/logo-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<div class="bar">Boutique LaFeuilleDeComptes sur Etsy · téléchargement depuis ta page Achats</div>
+<header class="top"><div class="wrap nav">
+<a href="index.html" class="logo"><img src="img/marque.png" alt="" width="44" height="38">LaFeuilleDeComptes</a>
+<button class="burger" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav">☰</button>
+<nav id="nav" aria-label="Navigation principale"><a href="index.html#modeles">Modèles</a><a href="index.html#quiz">Quel fichier ?</a><a href="a-propos.html">À propos</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></nav>
+</div></header>
+<main id="main">
+<div class="wrap narrow"><div class="page-h"><h1>Programme testeurs</h1><p>Teste un fichier avant tout le monde et dis-moi honnêtement ce que tu en penses.</p></div>
+<div class="prose"><div class="counter" data-places></div>
+<p>Je cherche 15 testeurs. Tu reçois un fichier et tu t'engages à donner un avis honnête : positif ou non. <b>Les avis publiés le sont sans retouche</b>, et je n'en publie aucun tant que je n'en ai pas reçu.</p>
+<form class="f" data-form="testeurs">
+<div><label for="t-prenom">Prénom</label><input type="text" id="t-prenom" name="prenom" required autocomplete="given-name"></div>
+<div><label for="t-email">E-mail</label><input type="email" id="t-email" name="email" required autocomplete="email"></div>
+<div><label for="t-fichier">Fichier souhaité</label><select id="t-fichier" name="fichier"><option value="micro">Tableau de bord micro-entrepreneur</option><option value="couple">Budget couple</option><option value="budget-du-mois">Mon budget du mois</option><option value="mariage">Budget mariage complet</option><option value="achat">Simulateur d'achat de résidence principale</option><option value="lmnp">Simulateur LMNP</option></select></div>
+<label class="chk" for="t-engage"><input type="checkbox" id="t-engage" name="engagement" value="oui" required><span>Je m'engage à donner un avis honnête après avoir utilisé le fichier.</span></label>
+<label class="chk" for="t-consent"><input type="checkbox" id="t-consent" name="consentement" value="oui" required><span>J'accepte que mes données soient utilisées pour gérer le programme testeurs. Détails dans la <a href="confidentialite.html">politique de confidentialité</a>.</span></label>
+<div class="hp" aria-hidden="true"><label for="t-hp">Ne pas remplir</label><input type="text" id="t-hp" name="website" tabindex="-1" autocomplete="off"></div>
+<button class="btn primary" type="submit">Je candidate</button><div class="form-msg" role="status"></div></form></div></div></main>
+<footer class="site"><div class="wrap">
+<div class="fg">
+<div><a href="index.html" class="logo"><img src="img/marque.png" alt="" width="44" height="38">LaFeuilleDeComptes</a>
+<p style="margin-top:12px;max-width:300px">Vos modèles Excel pour mieux planifier.</p>
+<p style="margin-top:10px"><a href="https://lafeuilledecomptes.etsy.com/fr" rel="noopener" target="_blank">Boutique sur Etsy ↗</a></p></div>
+<div><h4>Modèles</h4><a href="index.html#modeles">Tous les modèles</a><a href="index.html#exemple">Voir un exemple</a><a href="testeurs.html">Programme testeurs</a><a href="mises-a-jour.html">Mises à jour</a></div>
+<div><h4>Aide</h4><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="a-propos.html">À propos</a></div>
+<div><h4>Informations</h4><a href="mentions-legales.html">Mentions légales</a><a href="conditions.html">Conditions d'achat</a><a href="licence.html">Licence d'utilisation</a><a href="confidentialite.html">Confidentialité</a></div>
+</div>
+<p class="legal">Les fichiers sont des outils de suivi et de simulation à visée pédagogique. Ils ne constituent ni un conseil en investissement, ni une prévision de la performance future de tes placements, ni un conseil juridique, fiscal ou comptable. Les résultats dépendent des données que tu saisis. Les captures montrent des exemples fictifs. Les achats se font sur Etsy. Ce site n'utilise aucun cookie de suivi.</p>
+</div></footer>
+<script src="js/main.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
